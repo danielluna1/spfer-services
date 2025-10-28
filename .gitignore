@@ -1,0 +1,7 @@
+# Ignorar dependencias instaladas por npm
+node_modules/
+
+# Ignorar logs y temporales
+*.log
+.DS_Store
+.env
